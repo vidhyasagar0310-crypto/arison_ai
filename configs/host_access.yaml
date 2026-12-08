@@ -1,0 +1,34 @@
+enabled: true
+
+allowed_directories:
+  - "~/Documents"
+  - "~/Downloads"
+  - "~/Desktop"
+
+allowed_apps:
+  - code
+  - explorer
+  - chrome
+  - notepad
+
+blocked_directories:
+  - "C:/Windows"
+  - "C:/Program Files"
+  - "C:/Program Files (x86)"
+  - "/etc"
+  - "/System"
+  - "/usr"
+  - "/bin"
+  - "/sbin"
+  - "~/.ssh"
+  - "~/.aws"
+  - "~/.gnupg"
+
+blocked_file_patterns:
+  - ".env"
+  - ".env.*"
+  - "*.key"
+  - "*.pem"
+  - "id_rsa"
+  - "id_ed25519"
+  - "*.credentials*"

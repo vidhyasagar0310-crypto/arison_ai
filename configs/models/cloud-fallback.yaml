@@ -1,0 +1,7 @@
+slug: cloud-fallback
+provider: gemini
+model_name: gemini/gemini-2.5-flash
+is_local: false
+vram_gb: 0.0
+context_window: 128000
+fallback_model: deepseek/deepseek-chat

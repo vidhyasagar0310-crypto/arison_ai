@@ -1,0 +1,19 @@
+# Dynamic MCP Plugin Servers (loaded at startup & POST /api/configs/reload)
+# Set enabled: true once the target MCP server binary or SSE URL is ready.
+servers:
+  - name: github
+    transport: stdio
+    command: npx
+    args: ["-y", "@modelcontextprotocol/server-github"]
+    enabled: false
+
+  - name: playwright
+    transport: stdio
+    command: npx
+    args: ["-y", "@playwright/mcp@latest"]
+    enabled: false
+
+  - name: local-postgres
+    transport: sse
+    url: "http://localhost:8090/sse"
+    enabled: false

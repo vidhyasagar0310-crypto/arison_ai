@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+models/*.onnx
+models/*.onnx.json
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

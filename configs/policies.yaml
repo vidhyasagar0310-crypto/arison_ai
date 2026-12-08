@@ -1,0 +1,92 @@
+default_profile: standard
+
+profiles:
+  locked:
+    auto:
+      - read_file
+      - list_files
+      - git_status
+      - git_diff
+      - web_search
+      - fetch_url
+    approve: []
+    block:
+      - write_file
+      - edit_file
+      - git_commit
+      - run_terminal
+      - list_host_files
+      - read_host_file
+      - write_host_file
+      - launch_app
+      - generate_image
+      - generate_video
+      - delete_system_file
+
+  standard:
+    auto:
+      - read_file
+      - list_files
+      - git_status
+      - git_diff
+      - web_search
+      - fetch_url
+      - list_host_files
+    approve:
+      - write_file
+      - edit_file
+      - git_commit
+      - run_terminal
+      - read_host_file
+      - write_host_file
+      - launch_app
+      - generate_image
+      - generate_video
+    block:
+      - delete_system_file
+
+  workspace_auto:
+    auto:
+      - read_file
+      - list_files
+      - git_status
+      - git_diff
+      - web_search
+      - fetch_url
+      - write_file
+      - edit_file
+      - list_host_files
+      - read_host_file
+    approve:
+      - git_commit
+      - run_terminal
+      - write_host_file
+      - launch_app
+      - generate_image
+      - generate_video
+    block:
+      - delete_system_file
+
+blocked_path_patterns:
+  - ".env"
+  - ".env.*"
+  - "*.pem"
+  - "*.key"
+  - "id_rsa"
+  - "id_ed25519"
+  - "*.credentials*"
+
+blocked_command_patterns:
+  - "rm -rf"
+  - "rm -fr"
+  - "del /f"
+  - "rmdir /s"
+  - "mkfs"
+  - "dd if="
+  - "shutdown"
+  - "reboot"
+  - "format "
+  - "chmod 777 /"
+  - ":(){"
+  - "curl | sh"
+  - "wget | sh"

@@ -1,0 +1,8 @@
+slug: qwen-coder-7b
+provider: ollama
+model_name: qwen2.5-coder:7b-q4_K_M
+is_local: true
+vram_gb: 4.8
+context_window: 16384
+base_url: http://localhost:11434
+fallback_model: anthropic/claude-sonnet-4-5

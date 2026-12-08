@@ -1,0 +1,7 @@
+slug: claude-sonnet
+provider: anthropic
+model_name: anthropic/claude-sonnet-4-5
+is_local: false
+vram_gb: 0.0
+context_window: 200000
+fallback_model: gemini/gemini-2.5-flash

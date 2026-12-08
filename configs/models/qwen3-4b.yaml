@@ -1,0 +1,8 @@
+slug: qwen3-4b
+provider: ollama
+model_name: qwen3:4b
+is_local: true
+vram_gb: 3.2
+context_window: 8192
+base_url: http://localhost:11434
+fallback_model: gemini/gemini-2.5-flash
